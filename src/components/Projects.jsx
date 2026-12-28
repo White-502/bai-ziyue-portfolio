@@ -181,7 +181,6 @@ export default function Projects({ onOpenStill }) {
           <div
             className={`project-grid ${isFiltered ? 'project-grid--filtered' : ''}`}
             key={activeFilter}
-            data-reveal
           >
             {visibleProjects.map((project, index) => (
               <ProjectCard

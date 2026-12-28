@@ -38,7 +38,7 @@ export default function About() {
             <figure className="about-photo about-photo--original">
               <div className="about-photo__image">
                 <img
-                  src="/assets/images/portrait-original.jpg"
+                  src="./assets/images/portrait-original.jpg"
                   alt="白子跃人物照"
                   loading="lazy"
                   decoding="async"

@@ -29,9 +29,9 @@ export default function Hero() {
           loop
           playsInline
           preload="auto"
-          poster="/assets/images/hero-poster.jpg"
+          poster="./assets/images/hero-poster.jpg"
         >
-          <source src="/assets/videos/coffee-hero-full.mp4" type="video/mp4" />
+          <source src="./assets/videos/coffee-hero-full.mp4" type="video/mp4" />
         </video>
         <div className="hero__veil" />
         <div className="hero__grain" />

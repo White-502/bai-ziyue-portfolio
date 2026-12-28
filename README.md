@@ -20,9 +20,16 @@ npm run build
 npm run preview
 ```
 
+## 在线部署
+
+- 正式访问地址：<https://bai-ziyue-portfolio.pages.dev/>
+- GitHub 仓库：<https://github.com/White-502/bai-ziyue-portfolio>
+- 托管平台：Cloudflare Pages
+- `main` 分支收到新提交后自动构建并发布
+
 ## 页面模块
 
-1. 全屏首页 Hero：咖啡品牌片循环视频、大标题、导航与联系按钮
+1. 全屏首页 Hero：咖啡品牌片完整视频、大标题、导航与联系按钮
 2. 个人经历：左侧欢迎标题与个人介绍、右侧单张职业照排版、项目数据与工作轨迹
 3. 精选项目：12 支完整原时长视频作品，支持分类筛选、悬停预览与弹窗播放
 4. 影像与静帧：产品静物与视频静帧画廊，支持大图灯箱
